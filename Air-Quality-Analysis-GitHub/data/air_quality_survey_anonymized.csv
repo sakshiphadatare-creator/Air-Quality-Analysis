@@ -1,0 +1,52 @@
+Age,Where do you live?,Do any of your family members face health issues due to air pollution?,How many family members are affected by air pollution?,How would you rate the air quality in your area?,Are you aware of AQI (Air Quality Index)?,Do you check AQI before going outside?,What do you think is the main cause of air pollution?,What health issues are caused by air pollution?
+20,Rural,No,,Moderate,No,No,Industrial,Other
+20,Urban,No,,Moderate,Yes,No,Industrial,Eye irritation
+19,Urban,No,,Moderate,Yes,No,Industrial,Breathing problems
+20,Urban,Yes,2,Moderate,Yes,Sometimes,Vehicles,Eye irritation;Allergies
+19,Urban,No,,Good,Yes,Yes,Burning waste,Breathing problems;Cough;Allergies
+19,Urban,Not Sure,More than 4,Good,Yes,Sometimes,Burning waste,Other
+20,Urban,Yes,4,Good,Yes,Yes,Vehicles,Asthma
+19,Urban,No,,Poor,Yes,Sometimes,Industrial,Cough;Eye irritation
+20,Urban,Yes,2,Poor,Yes,Sometimes,Construction,Breathing problems;Cough;Eye irritation;Allergies
+20,Urban,No,,Moderate,Yes,No,Industrial,Eye irritation
+19,Urban,Yes,2,Moderate,Yes,No,Vehicles,Breathing problems;Eye irritation;Allergies
+38,Rural,Yes,2,Moderate,Yes,Sometimes,Burning waste,Eye irritation
+17,Rural,Yes,More than 4,Good,Yes,Yes,Others,
+20,Urban,Yes,2,Moderate,Yes,No,Vehicles,Breathing problems;Cough;Eye irritation;Allergies
+30,Urban,Yes,2,Moderate,Yes,Sometimes,Vehicles,Cough;Allergies
+20,Rural,Yes,1,Moderate,Yes,Sometimes,Industrial,Asthma
+27,Rural,No,,Good,Yes,Sometimes,Vehicles,Allergies
+19,Urban,Not Sure,,Poor,No,No,Construction,Breathing problems;Eye irritation
+19,Urban,No,,Good,No,No,Industrial,
+34,Urban,Yes,1,Poor,Yes,Yes,Vehicles,Breathing problems;Cough;Eye irritation;Allergies
+19,Urban,No,,Moderate,No,No,Industrial,Other
+25,Urban,Not Sure,,Moderate,Yes,Sometimes,Industrial,Breathing problems;Cough;Eye irritation
+18,Urban,Yes,2,Poor,Yes,Yes,Vehicles,Breathing problems
+20,Urban,Yes,1,Moderate,Yes,No,Vehicles,Breathing problems;Asthma;Allergies
+19,Urban,No,,Moderate,Yes,Sometimes,Vehicles,Breathing problems;Asthma;Cough;Eye irritation;Allergies
+20,Urban,No,,Moderate,No,No,Industrial,Breathing problems;Cough
+40,Urban,Yes,2,Moderate,Yes,No,Vehicles,Eye irritation;Allergies
+23,Urban,Yes,1,Moderate,No,No,Vehicles,Allergies
+19,Rural,Yes,,Very poor,Yes,Yes,Vehicles,Breathing problems
+28,Urban,Not Sure,,Very poor,Yes,Yes,Burning waste,Eye irritation
+20,Urban,No,,Good,Yes,Sometimes,Industrial,Breathing problems;Eye irritation
+23,Urban,Not Sure,,Moderate,Yes,Sometimes,Industrial,Allergies
+24,Rural,Yes,1,Good,Yes,Yes,Vehicles,Breathing problems
+25,Urban,Yes,,Moderate,Yes,No,Vehicles,Asthma
+36,Urban,Not Sure,,Poor,Yes,Yes,Industrial,Breathing problems;Eye irritation
+20,Rural,Yes,2,Moderate,Yes,Sometimes,Burning waste,Breathing problems;Eye irritation
+18,Rural,Not Sure,1,Moderate,No,Sometimes,Industrial,Cough;Eye irritation
+25,Urban,Yes,3,Moderate,Yes,Sometimes,Vehicles,Eye irritation;Allergies;Other
+22,Urban,Yes,2,Moderate,Yes,Sometimes,Vehicles,Eye irritation;Allergies
+22,Rural,No,,Good,No,,Vehicles,
+28,Urban,No,,Good,Yes,Yes,Others,Other
+18+,Urban,No,,Good,Yes,No,Industrial,Breathing problems;Asthma
+22,Urban,Not Sure,,Moderate,Yes,No,Vehicles,
+19,Rural,Not Sure,1,Good,No,No,Burning waste,Cough;Eye irritation
+18,Urban,No,,Moderate,No,No,Vehicles,Asthma;Cough
+20,Urban,Yes,1,Moderate,Yes,No,Industrial,Breathing problems;Cough;Eye irritation
+19,Urban,Not Sure,1,Moderate,Yes,Yes,Vehicles,Breathing problems;Asthma;Eye irritation
+19,Urban,No,,Poor,Yes,Yes,Construction,Breathing problems;Asthma;Eye irritation;Allergies
+19,Urban,Yes,,Poor,Yes,No,Vehicles,Breathing problems;Eye irritation
+15,Urban,No,,Poor,Yes,No,Vehicles,Breathing problems;Cough;Eye irritation
+19,Urban,No,,Moderate,Yes,No,Burning waste,Breathing problems
